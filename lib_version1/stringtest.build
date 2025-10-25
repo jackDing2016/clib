@@ -1,0 +1,1 @@
+gcc stringtest.c string.c 
